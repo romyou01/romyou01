@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#151515">
+    <title>romyou AJ</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h2>romyou AJ</h2>
+        <h1>اش باليك</h1>
+
+        <img id="mainImage" src="1.png" alt="الصورة الرئيسية">
+
+        <div id="choices">
+            <div class="buttons">
+                <button type="button" class="red" data-choice="red">
+                    الخيار الأحمر
+                </button>
+
+                <button type="button" class="blue" data-choice="blue">
+                    الخيار الأزرق
+                </button>
+            </div>
+
+            <button type="button" class="neutral" data-choice="new">
+                حتى شي لون
+            </button>
+        </div>
+
+        <img id="resultImage" class="hidden" src="" alt="الصورة المختارة">
+
+        <button type="button" id="backButton" class="back hidden">
+            العودة
+        </button>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
